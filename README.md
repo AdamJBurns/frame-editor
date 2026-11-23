@@ -2,6 +2,9 @@
 
 A small design editor, with a canvas, a layers list and a properties panel with a fill colour picker, built with Next.js, React and Motion.
 
+> [!IMPORTANT]
+> This is really just a frame. You can move, resize and style the frame and try it in preview, but no other features work: the page and tiles can't be selected, you can't add or delete layers, and changes aren't saved.
+
 ![The editor: a frame selected on the canvas, with the properties panel and the fill picker open](docs/preview.jpg)
 
 ## Features
